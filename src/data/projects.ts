@@ -8,6 +8,10 @@ export const projects: readonly Project[] = [
     category: 'Full Stack PC Building Platform',
     description: 'A full-stack application for creating and managing custom PC builds.',
     featured: true,
+    image: {
+      src: `${import.meta.env.BASE_URL}img/pc_architect.png`,
+      alt: 'PC Architect interface for building a custom PC',
+    },
     highlights: [
       'Hardware selection and personal build management',
       'Authentication and protected user accounts',
@@ -27,6 +31,10 @@ export const projects: readonly Project[] = [
     category: 'Full Stack Educational Platform',
     description: 'A full-stack educational application with a React frontend, REST API and MongoDB database.',
     featured: true,
+        image: {
+      src: `${import.meta.env.BASE_URL}img/cursology.png`,
+      alt: 'An online learning platform for exploring courses and developing new skills',
+    },
     highlights: [
       'Type-safe frontend and backend architecture',
       'Centralized state management with Redux Toolkit',

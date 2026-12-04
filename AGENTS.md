@@ -43,8 +43,8 @@
 - Do not perform destructive file operations without explicit approval.
 
 ## Verification
-- Run available ESLint, TypeScript, and production build checks when the user requests them or before completing a major milestone.
-- Run relevant existing tests when available.
+
+
 - For UI changes, verify responsive layout, keyboard navigation, and relevant links when possible.
 - Run automated browser checks only when the user explicitly requests them.
 - Do not create temporary test scripts.

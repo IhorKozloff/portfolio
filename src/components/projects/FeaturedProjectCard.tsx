@@ -17,7 +17,7 @@ export function FeaturedProjectCard({ project, previewOnRight }: FeaturedProject
       className="grid min-w-0 items-center gap-5 rounded-card border border-border bg-surface/75 p-4 shadow-card sm:gap-6 sm:p-6 md:grid-cols-2 lg:gap-8 lg:p-8"
     >
       <div className={previewOnRight ? 'min-w-0 md:order-last' : 'min-w-0'}>
-        <ProjectPreview {...project} />
+        <ProjectPreview {...project} imageFit="cover" />
       </div>
       <div className="grid min-w-0 gap-3">
         <div>
