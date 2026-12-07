@@ -1,3 +1,6 @@
+import cursologyImage from '../assets/img/cursology.png'
+import pcArchitectImage from '../assets/img/pc_architect.png'
+import walletImage from '../assets/img/wallet.png'
 import type { Project } from '../types/project'
 
 export const projects: readonly Project[] = [
@@ -9,7 +12,7 @@ export const projects: readonly Project[] = [
     description: 'A full-stack application for creating and managing custom PC builds.',
     featured: true,
     image: {
-      src: `${import.meta.env.BASE_URL}img/pc_architect.png`,
+      src: pcArchitectImage,
       alt: 'PC Architect interface for building a custom PC',
     },
     highlights: [
@@ -31,8 +34,8 @@ export const projects: readonly Project[] = [
     category: 'Full Stack Educational Platform',
     description: 'A full-stack educational application with a React frontend, REST API and MongoDB database.',
     featured: true,
-        image: {
-      src: `${import.meta.env.BASE_URL}img/cursology.png`,
+    image: {
+      src: cursologyImage,
       alt: 'An online learning platform for exploring courses and developing new skills',
     },
     highlights: [
@@ -54,6 +57,10 @@ export const projects: readonly Project[] = [
     category: 'Personal Finance Application',
     description: 'A full-stack application for managing personal finances.',
     featured: false,
+    image: {
+      src: walletImage,
+      alt: 'Wallet personal finance application interface',
+    },
     technologies: [
       'React', 'TypeScript', 'Redux Toolkit', 'RTK Query', 'Styled Components',
       'Node.js', 'Express.js', 'MongoDB', 'Jest',
