@@ -1,3 +1,5 @@
+type ProjectImage = { src: string; alt: string }
+
 export type Project = {
   id: string
   slug: string
@@ -7,7 +9,8 @@ export type Project = {
   featured: boolean
   highlights?: readonly string[]
   technologies: readonly string[]
-  image?: { src: string; alt: string }
+  image?: ProjectImage
+  gallery?: readonly ProjectImage[]
   liveUrl?: string
   githubUrl?: string
 }

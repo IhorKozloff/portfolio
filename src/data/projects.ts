@@ -1,5 +1,10 @@
-import cursologyImage from '../assets/img/cursology.png'
-import pcArchitectImage from '../assets/img/pc_architect.png'
+import cursologyMain from '../assets/img/cursology/main.png'
+import cursologySecond from '../assets/img/cursology/2.png'
+import cursologyThird from '../assets/img/cursology/3.png'
+import cursologyFourth from '../assets/img/cursology/4.png'
+import pcArchitectMain from '../assets/img/pc_architect/main.png'
+import pcArchitectSecond from '../assets/img/pc_architect/1.png'
+import pcArchitectThird from '../assets/img/pc_architect/2.png'
 import walletImage from '../assets/img/wallet.png'
 import type { Project } from '../types/project'
 
@@ -11,10 +16,11 @@ export const projects: readonly Project[] = [
     category: 'Full Stack PC Building Platform',
     description: 'A full-stack application for creating and managing custom PC builds.',
     featured: true,
-    image: {
-      src: pcArchitectImage,
-      alt: 'PC Architect interface for building a custom PC',
-    },
+    gallery: [
+      { src: pcArchitectMain, alt: 'PC Architect interface for building a custom PC' },
+      { src: pcArchitectSecond, alt: 'PC Architect interface, screenshot 2' },
+      { src: pcArchitectThird, alt: 'PC Architect interface, screenshot 3' },
+    ],
     highlights: [
       'Hardware selection and personal build management',
       'Authentication and protected user accounts',
@@ -34,10 +40,12 @@ export const projects: readonly Project[] = [
     category: 'Full Stack Educational Platform',
     description: 'A full-stack educational application with a React frontend, REST API and MongoDB database.',
     featured: true,
-    image: {
-      src: cursologyImage,
-      alt: 'An online learning platform for exploring courses and developing new skills',
-    },
+    gallery: [
+      { src: cursologyMain, alt: 'Cursology online learning platform homepage' },
+      { src: cursologySecond, alt: 'Cursology interface, screenshot 2' },
+      { src: cursologyThird, alt: 'Cursology interface, screenshot 3' },
+      { src: cursologyFourth, alt: 'Cursology interface, screenshot 4' },
+    ],
     highlights: [
       'Type-safe frontend and backend architecture',
       'Centralized state management with Redux Toolkit',
