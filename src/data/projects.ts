@@ -18,6 +18,9 @@ export const projects: readonly Project[] = [
     category: 'Full Stack Educational Platform',
     description: 'A full-stack educational application with a React frontend, REST API and MongoDB database.',
     featured: true,
+    liveUrl: 'https://ihorkozloff.github.io/cursology-front/',
+    frontendUrl: 'https://github.com/IhorKozloff/cursology-front',
+    backendUrl: 'https://github.com/IhorKozloff/cursology_back',
     gallery: [
       { src: cursologyMain, alt: 'Cursology online learning platform homepage' },
       { src: cursologySecond, alt: 'Cursology interface, screenshot 2' },
@@ -25,15 +28,18 @@ export const projects: readonly Project[] = [
       { src: cursologyFourth, alt: 'Cursology interface, screenshot 4' },
     ],
     highlights: [
-      'Type-safe frontend and backend architecture',
+      'Type-safe React frontend and modular REST API architecture',
       'Centralized state management with Redux Toolkit',
       'API integration and caching with RTK Query',
       'Reusable UI components with Storybook',
-      'REST API and MongoDB integration',
+      'JWT-based authentication',
+      'Server-side request validation with Joi',
+      'MongoDB data modeling with Mongoose',
     ],
     technologies: [
       'React', 'TypeScript', 'Redux Toolkit', 'RTK Query', 'Tailwind CSS',
-      'Storybook', 'Node.js', 'Express.js', 'MongoDB',
+      'Storybook', 'React Router', 'Redux Persist', 'Styled Components', 'Formik', 'React Player',
+      'Node.js', 'Express.js', 'MongoDB', 'Mongoose', 'JWT', 'Joi', 'CORS', 'dotenv',
     ],
   },
   {

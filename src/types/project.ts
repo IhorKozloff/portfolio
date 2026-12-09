@@ -13,4 +13,6 @@ export type Project = {
   gallery?: readonly ProjectImage[]
   liveUrl?: string
   githubUrl?: string
+  frontendUrl?: string
+  backendUrl?: string
 }

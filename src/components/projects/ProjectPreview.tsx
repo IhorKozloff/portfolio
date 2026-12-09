@@ -13,6 +13,7 @@ const projectIcons: Readonly<Partial<Record<string, LucideIcon>>> = {
 
 type ProjectPreviewProps = Pick<Project, 'id' | 'title' | 'image' | 'gallery'> & {
   imageFit?: 'contain' | 'cover'
+  alignControls?: boolean
   className?: string
 }
 
@@ -23,7 +24,7 @@ function slideTransform(position: number) {
   return `translateX(${-position * 100}%)`
 }
 
-export function ProjectPreview({ id, title, image, gallery, imageFit = 'contain', className = '' }: ProjectPreviewProps) {
+export function ProjectPreview({ id, title, image, gallery, imageFit = 'contain', alignControls = false, className = '' }: ProjectPreviewProps) {
   const [activeIndex, setActiveIndex] = useState(0)
   const trackRef = useRef<HTMLDivElement>(null)
   const currentIndex = useRef(0)
@@ -107,7 +108,7 @@ export function ProjectPreview({ id, title, image, gallery, imageFit = 'contain'
         )}
       </div>
       {slideCount > 1 && (
-        <div className="mt-2 flex items-center justify-center gap-3.5" role="group" aria-label={`${title} gallery controls`}>
+        <div className={`mt-2 flex items-center justify-center gap-3.5 ${alignControls ? 'md:mt-0 md:self-center' : ''}`} role="group" aria-label={`${title} gallery controls`}>
           <button type="button" aria-label={`Previous ${title} screenshot`} className={arrowClass} onClick={() => moveSlide(-1)}>
             <ChevronLeft {...arrowIconProps} />
           </button>
