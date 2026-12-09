@@ -14,6 +14,7 @@ const projectIcons: Readonly<Partial<Record<string, LucideIcon>>> = {
 type ProjectPreviewProps = Pick<Project, 'id' | 'title' | 'image' | 'gallery'> & {
   imageFit?: 'contain' | 'cover'
   alignControls?: boolean
+  stretchViewport?: boolean
   className?: string
 }
 
@@ -24,7 +25,9 @@ function slideTransform(position: number) {
   return `translateX(${-position * 100}%)`
 }
 
-export function ProjectPreview({ id, title, image, gallery, imageFit = 'contain', alignControls = false, className = '' }: ProjectPreviewProps) {
+export function ProjectPreview({
+  id, title, image, gallery, imageFit = 'contain', alignControls = false, stretchViewport = false, className = '',
+}: ProjectPreviewProps) {
   const [activeIndex, setActiveIndex] = useState(0)
   const trackRef = useRef<HTMLDivElement>(null)
   const currentIndex = useRef(0)
@@ -33,6 +36,7 @@ export function ProjectPreview({ id, title, image, gallery, imageFit = 'contain'
   const slideCount = gallery?.length ?? 0
   const activeImage = gallery?.[activeIndex] ?? image
   const imageFitClass = imageFit === 'cover' ? 'object-cover' : 'object-contain'
+  const viewportClass = stretchViewport ? 'bg-surface lg:aspect-auto lg:self-stretch' : 'bg-background'
   const slides = gallery && slideCount > 1
     ? [gallery[slideCount - 1], ...gallery, gallery[0]]
     : []
@@ -82,7 +86,7 @@ export function ProjectPreview({ id, title, image, gallery, imageFit = 'contain'
 
   return (
     <div className={`w-full ${className}`}>
-      <div className="aspect-[16/10] w-full self-center overflow-hidden rounded-lg border border-border bg-background">
+      <div className={`aspect-[16/10] w-full self-center overflow-hidden rounded-lg border border-border ${viewportClass}`}>
         {slides.length > 0 ? (
           <div ref={trackRef} className="relative size-full">
             {slides.map((slide, position) => (

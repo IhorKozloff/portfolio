@@ -8,9 +8,10 @@ type FeaturedProjectCardProps = {
 }
 
 export function FeaturedProjectCard({ project, previewOnRight }: FeaturedProjectCardProps) {
-  const { slug, title, category, description, highlights, technologies } = project
+  const { id, slug, title, category, description, highlights, technologies } = project
   const headingId = `project-${slug}`
   const hasRepositoryLinks = Boolean(project.frontendUrl || project.backendUrl)
+  const stretchPreview = id === 'cursology'
   const detailsColumn = previewOnRight ? 'md:col-start-1' : 'md:col-start-2'
 
   return (
@@ -20,11 +21,12 @@ export function FeaturedProjectCard({ project, previewOnRight }: FeaturedProject
     >
       <ProjectPreview
         {...project}
-        imageFit="cover"
+        imageFit={stretchPreview ? 'contain' : 'cover'}
         alignControls={hasRepositoryLinks}
+        stretchViewport={stretchPreview}
         className={`min-w-0 md:row-span-2 md:row-start-1 md:grid md:grid-rows-subgrid md:self-stretch ${previewOnRight ? 'md:col-start-2' : 'md:col-start-1'}`}
       />
-      <div className={`grid min-w-0 gap-3 md:row-start-1 ${detailsColumn} ${hasRepositoryLinks ? 'md:self-end' : ''}`}>
+      <div className={`grid min-w-0 gap-3 md:row-start-1 ${detailsColumn} ${hasRepositoryLinks ? 'md:self-end' : ''} ${stretchPreview ? 'lg:self-stretch lg:pb-2.5' : ''}`}>
         <div>
           <p className="mb-2 text-xs font-semibold tracking-widest text-accent-light">FEATURED PROJECT</p>
           <h3 id={headingId} className="text-2xl font-semibold tracking-tight lg:text-3xl">{title}</h3>
