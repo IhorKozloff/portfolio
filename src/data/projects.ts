@@ -5,7 +5,9 @@ import cursologyFourth from '../assets/img/cursology/4.png'
 import pcArchitectMain from '../assets/img/pc_architect/main.png'
 import pcArchitectSecond from '../assets/img/pc_architect/1.png'
 import pcArchitectThird from '../assets/img/pc_architect/2.png'
+import movieImage from '../assets/img/movie.png'
 import walletImage from '../assets/img/wallet.png'
+import weatherImage from '../assets/img/weather.png'
 import type { Project } from '../types/project'
 
 export const projects: readonly Project[] = [
@@ -81,6 +83,10 @@ export const projects: readonly Project[] = [
     category: 'Movie Discovery Application',
     description: 'A web application for discovering movies and exploring movie information.',
     featured: false,
+    image: {
+      src: movieImage,
+      alt: 'Movie Library project preview',
+    },
     technologies: ['React', 'React Router', 'Redux', 'Redux Persist', 'Axios', 'Formik', 'Tailwind CSS'],
   },
   {
@@ -90,6 +96,10 @@ export const projects: readonly Project[] = [
     category: 'Weather Application',
     description: 'A multilingual weather application with a season-based user interface.',
     featured: false,
+    image: {
+      src: weatherImage,
+      alt: 'W-Clear weather application interface',
+    },
     technologies: ['JavaScript', 'HTML5', 'CSS3', 'SASS'],
   },
 ]
