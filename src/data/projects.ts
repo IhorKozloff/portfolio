@@ -1,6 +1,7 @@
 import cursologyMain from '../assets/img/cursology/main.webp'
 import cursologySecond from '../assets/img/cursology/2.webp'
-import cursologyThird from '../assets/img/cursology/3.png'
+import cursologyThird from '../assets/img/cursology/3.webp'
+import cursologyFourth from '../assets/img/cursology/4.webp'
 import pcArchitectMain from '../assets/img/pc_architect/main.png'
 import pcArchitectSecond from '../assets/img/pc_architect/1.png'
 import pcArchitectThird from '../assets/img/pc_architect/2.png'
@@ -23,7 +24,8 @@ export const projects: readonly Project[] = [
     gallery: [
       { src: cursologyMain, alt: 'Cursology homepage header and hero with the Get Started button' },
       { src: cursologySecond, alt: 'Cursology course library with search, category navigation, and four recommended courses' },
-      { src: cursologyThird, alt: 'Cursology interface, screenshot 3' },
+      { src: cursologyThird, alt: 'React Classes course page with a video preview, four course sections, and learning objectives' },
+      { src: cursologyFourth, alt: 'JavaScript development environment lesson with its video player, description, and next lesson card' },
     ],
     highlights: [
       'Type-safe React frontend and modular REST API architecture',
