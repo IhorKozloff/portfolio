@@ -1,7 +1,6 @@
-import cursologyMain from '../assets/img/cursology/main.png'
-import cursologySecond from '../assets/img/cursology/2.png'
+import cursologyMain from '../assets/img/cursology/main.webp'
+import cursologySecond from '../assets/img/cursology/2.webp'
 import cursologyThird from '../assets/img/cursology/3.png'
-import cursologyFourth from '../assets/img/cursology/4.png'
 import pcArchitectMain from '../assets/img/pc_architect/main.png'
 import pcArchitectSecond from '../assets/img/pc_architect/1.png'
 import pcArchitectThird from '../assets/img/pc_architect/2.png'
@@ -22,10 +21,9 @@ export const projects: readonly Project[] = [
     frontendUrl: 'https://github.com/IhorKozloff/cursology-front',
     backendUrl: 'https://github.com/IhorKozloff/cursology_back',
     gallery: [
-      { src: cursologyMain, alt: 'Cursology online learning platform homepage' },
-      { src: cursologySecond, alt: 'Cursology interface, screenshot 2' },
+      { src: cursologyMain, alt: 'Cursology homepage header and hero with the Get Started button' },
+      { src: cursologySecond, alt: 'Cursology course library with search, category navigation, and four recommended courses' },
       { src: cursologyThird, alt: 'Cursology interface, screenshot 3' },
-      { src: cursologyFourth, alt: 'Cursology interface, screenshot 4' },
     ],
     highlights: [
       'Type-safe React frontend and modular REST API architecture',
