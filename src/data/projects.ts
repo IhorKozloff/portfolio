@@ -12,30 +12,6 @@ import type { Project } from '../types/project'
 
 export const projects: readonly Project[] = [
   {
-    id: 'pc-architect',
-    slug: 'pc-architect',
-    title: 'PC Architect',
-    category: 'Full Stack PC Building Platform',
-    description: 'A full-stack application for creating and managing custom PC builds.',
-    featured: true,
-    gallery: [
-      { src: pcArchitectMain, alt: 'PC Architect interface for building a custom PC' },
-      { src: pcArchitectSecond, alt: 'PC Architect interface, screenshot 2' },
-      { src: pcArchitectThird, alt: 'PC Architect interface, screenshot 3' },
-    ],
-    highlights: [
-      'Hardware selection and personal build management',
-      'Authentication and protected user accounts',
-      'Next.js App Router and PostgreSQL integration',
-      'Unit, integration and E2E testing',
-      'Docker containerization and GitHub Actions CI/CD',
-    ],
-    technologies: [
-      'Next.js', 'React', 'TypeScript', 'Tailwind CSS', 'shadcn/ui', 'Prisma',
-      'PostgreSQL', 'Jest', 'React Testing Library', 'Playwright', 'Docker', 'GitHub Actions',
-    ],
-  },
-  {
     id: 'cursology',
     slug: 'cursology',
     title: 'Cursology',
@@ -58,6 +34,30 @@ export const projects: readonly Project[] = [
     technologies: [
       'React', 'TypeScript', 'Redux Toolkit', 'RTK Query', 'Tailwind CSS',
       'Storybook', 'Node.js', 'Express.js', 'MongoDB',
+    ],
+  },
+  {
+    id: 'pc-architect',
+    slug: 'pc-architect',
+    title: 'PC Architect',
+    category: 'Full Stack PC Building Platform',
+    description: 'A full-stack application for creating and managing custom PC builds.',
+    featured: true,
+    gallery: [
+      { src: pcArchitectMain, alt: 'PC Architect interface for building a custom PC' },
+      { src: pcArchitectSecond, alt: 'PC Architect interface, screenshot 2' },
+      { src: pcArchitectThird, alt: 'PC Architect interface, screenshot 3' },
+    ],
+    highlights: [
+      'Hardware selection and personal build management',
+      'Authentication and protected user accounts',
+      'Next.js App Router and PostgreSQL integration',
+      'Unit, integration and E2E testing',
+      'Docker containerization and GitHub Actions CI/CD',
+    ],
+    technologies: [
+      'Next.js', 'React', 'TypeScript', 'Tailwind CSS', 'shadcn/ui', 'Prisma',
+      'PostgreSQL', 'Jest', 'React Testing Library', 'Playwright', 'Docker', 'GitHub Actions',
     ],
   },
   {
