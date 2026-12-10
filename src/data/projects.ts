@@ -75,6 +75,9 @@ export const projects: readonly Project[] = [
     category: 'Personal Finance Application',
     description: 'A full-stack application for managing personal finances.',
     featured: false,
+    liveUrl: 'https://ihorkozloff.github.io/wallet-web/#/wallet-web/',
+    frontendUrl: 'https://github.com/IhorKozloff/wallet-web',
+    backendUrl: 'https://github.com/IhorKozloff/wallet-back',
     image: {
       src: walletImage,
       alt: 'Wallet personal finance application interface',
@@ -91,6 +94,8 @@ export const projects: readonly Project[] = [
     category: 'Movie Discovery Application',
     description: 'A web application for discovering movies and exploring movie information.',
     featured: false,
+    liveUrl: 'https://ihorkozloff.github.io/movie-library/#/movie-library/',
+    githubUrl: 'https://github.com/IhorKozloff/movie-library',
     image: {
       src: movieImage,
       alt: 'Movie Library project preview',
@@ -104,6 +109,8 @@ export const projects: readonly Project[] = [
     category: 'Weather Application',
     description: 'A multilingual weather application with a season-based user interface.',
     featured: false,
+    liveUrl: 'https://ihorkozloff.github.io/weather-java-project/',
+    githubUrl: 'https://github.com/IhorKozloff/weather-java-project',
     image: {
       src: weatherImage,
       alt: 'W-Clear weather application interface',

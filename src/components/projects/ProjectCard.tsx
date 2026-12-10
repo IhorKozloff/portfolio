@@ -1,5 +1,5 @@
 import type { Project } from '../../types/project'
-import { ProjectLinks, ProjectTechnologies } from './ProjectMetadata'
+import { ProjectActionLinks, ProjectTechnologies } from './ProjectMetadata'
 import { ProjectPreview } from './ProjectPreview'
 
 export function ProjectCard({ project }: { project: Project }) {
@@ -10,7 +10,7 @@ export function ProjectCard({ project }: { project: Project }) {
   return (
     <article
       aria-labelledby={headingId}
-      className="flex min-w-0 flex-col rounded-card border border-border bg-surface/75 p-4 shadow-card sm:p-5"
+      className="@container flex min-w-0 flex-col rounded-card border border-border bg-surface/75 p-4 shadow-card sm:p-5"
     >
       <ProjectPreview {...project} imageFit={imageFit} />
       <div className="my-4 space-y-1">
@@ -19,7 +19,7 @@ export function ProjectCard({ project }: { project: Project }) {
       </div>
       <p className="mb-4 text-sm leading-relaxed text-text-secondary">{description}</p>
       <ProjectTechnologies technologies={technologies} />
-      <ProjectLinks {...project} />
+      <ProjectActionLinks {...project} compact />
     </article>
   )
 }

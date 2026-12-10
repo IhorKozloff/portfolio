@@ -1,5 +1,5 @@
 import type { Project } from '../../types/project'
-import { FeaturedProjectLinks, ProjectLinks, ProjectTechnologies } from './ProjectMetadata'
+import { ProjectActionLinks, ProjectLinks, ProjectTechnologies } from './ProjectMetadata'
 import { ProjectPreview } from './ProjectPreview'
 
 type FeaturedProjectCardProps = {
@@ -43,7 +43,7 @@ export function FeaturedProjectCard({ project, previewOnRight }: FeaturedProject
       </div>
       {hasRepositoryLinks && (
         <div className={`mt-2.5 sm:mt-3 md:row-start-2 md:mt-0 md:self-center ${detailsColumn}`}>
-          <FeaturedProjectLinks {...project} />
+          <ProjectActionLinks {...project} />
         </div>
       )}
     </article>

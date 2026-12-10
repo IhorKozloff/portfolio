@@ -7,6 +7,12 @@ const variantClasses = {
 
 type ButtonStyleProps = {
   variant?: keyof typeof variantClasses
+  size?: 'default' | 'compact'
+}
+
+const sizeClasses = {
+  default: 'min-h-11 gap-2 px-4 py-2 wrap-anywhere text-sm',
+  compact: 'min-h-10 shrink-0 gap-0.75 px-0.75 py-1 whitespace-nowrap text-sm @min-[288px]:gap-1 @min-[288px]:px-2 @min-[336px]:gap-1.5 @min-[336px]:px-3',
 }
 
 type ButtonProps = ButtonStyleProps & (
@@ -14,8 +20,8 @@ type ButtonProps = ButtonStyleProps & (
   | (ComponentPropsWithoutRef<'a'> & { href: string })
 )
 
-export function Button({ variant = 'primary', className = '', ...props }: ButtonProps) {
-  const classes = `inline-flex min-h-11 max-w-full items-center justify-center gap-2 rounded-lg border px-4 py-2 wrap-anywhere text-center text-sm font-semibold motion-safe:transition-[border-color,filter] disabled:cursor-not-allowed disabled:saturate-75 ${variantClasses[variant]} ${className}`
+export function Button({ variant = 'primary', size = 'default', className = '', ...props }: ButtonProps) {
+  const classes = `inline-flex max-w-full items-center justify-center rounded-lg border text-center font-semibold motion-safe:transition-[border-color,filter] disabled:cursor-not-allowed disabled:saturate-75 ${sizeClasses[size]} ${variantClasses[variant]} ${className}`
 
   if (typeof props.href === 'string') {
     return <a className={classes} {...props} />
