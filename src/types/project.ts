@@ -11,7 +11,7 @@ export type Project = {
   technologies: readonly string[]
   image?: ProjectImage
   gallery?: readonly ProjectImage[]
-  liveUrl?: string
+  liveUrl?: string | null
   githubUrl?: string
   frontendUrl?: string
   backendUrl?: string

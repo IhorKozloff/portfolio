@@ -10,7 +10,7 @@ type FeaturedProjectCardProps = {
 export function FeaturedProjectCard({ project, previewOnRight }: FeaturedProjectCardProps) {
   const { id, slug, title, category, description, highlights, technologies } = project
   const headingId = `project-${slug}`
-  const hasRepositoryLinks = Boolean(project.frontendUrl || project.backendUrl)
+  const hasRepositoryLinks = Boolean(project.githubUrl || project.frontendUrl || project.backendUrl)
   const stretchPreview = id === 'cursology'
   const detailsColumn = previewOnRight ? 'md:col-start-1' : 'md:col-start-2'
 

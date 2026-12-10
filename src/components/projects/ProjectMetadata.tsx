@@ -15,7 +15,7 @@ export function ProjectTechnologies({ technologies }: Pick<Project, 'technologie
   )
 }
 
-function isProjectUrl(href: string | undefined): href is string {
+function isProjectUrl(href: string | null | undefined): href is string {
   if (!href) return false
 
   try {
@@ -45,15 +45,31 @@ export function ProjectLinks({ title, liveUrl, githubUrl }: Pick<Project, 'title
   )
 }
 
-export function FeaturedProjectLinks({ title, liveUrl, frontendUrl, backendUrl }: Pick<Project, 'title' | 'liveUrl' | 'frontendUrl' | 'backendUrl'>) {
+const featuredLinkClass = 'gap-1.5! px-2.5! whitespace-nowrap active:brightness-90 focus-visible:outline-solid motion-safe:duration-200'
+
+export function FeaturedProjectLinks({ title, liveUrl, githubUrl, frontendUrl, backendUrl }: Pick<Project, 'title' | 'liveUrl' | 'githubUrl' | 'frontendUrl' | 'backendUrl'>) {
   const links = [
     { label: 'Live Demo', href: liveUrl, variant: 'primary' },
+    { label: 'Source Code', href: githubUrl, variant: 'secondary' },
     { label: 'Frontend', href: frontendUrl, variant: 'secondary' },
     { label: 'Backend', href: backendUrl, variant: 'secondary' },
   ] as const
 
   return (
     <div className="flex min-w-0 flex-wrap items-center gap-2">
+      {liveUrl === null && (
+        <span title="Coming soon" className="cursor-not-allowed">
+          <Button
+            disabled
+            aria-label={`Live Demo for ${title}`}
+            aria-description="Coming soon"
+            className={`${featuredLinkClass} pointer-events-none`}
+          >
+            <ArrowUpRight size={16} aria-hidden="true" />
+            Live Demo
+          </Button>
+        </span>
+      )}
       {links.map(({ label, href, variant }) => isProjectUrl(href) && (
         <Button
           key={label}
@@ -62,7 +78,7 @@ export function FeaturedProjectLinks({ title, liveUrl, frontendUrl, backendUrl }
           target="_blank"
           rel="noopener noreferrer"
           aria-label={`${label} for ${title}`}
-          className="gap-1.5! px-2.5! whitespace-nowrap active:brightness-90 focus-visible:outline-solid motion-safe:duration-200"
+          className={featuredLinkClass}
         >
           {variant === 'primary' ? <ArrowUpRight size={16} aria-hidden="true" /> : (
             <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">

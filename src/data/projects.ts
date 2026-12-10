@@ -49,6 +49,8 @@ export const projects: readonly Project[] = [
     category: 'Full Stack PC Building Platform',
     description: 'A full-stack application for creating and managing custom PC builds.',
     featured: true,
+    liveUrl: null,
+    githubUrl: 'https://github.com/IhorKozloff/PC_Architect',
     gallery: [
       { src: pcArchitectMain, alt: 'PC Architect interface for building a custom PC' },
       { src: pcArchitectSecond, alt: 'PC Architect interface, screenshot 2' },
