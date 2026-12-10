@@ -7,7 +7,7 @@ import pcArchitectSecond from '../assets/img/pc_architect/1.png'
 import pcArchitectThird from '../assets/img/pc_architect/2.png'
 import movieImage from '../assets/img/movie.png'
 import walletImage from '../assets/img/wallet.png'
-import weatherImage from '../assets/img/weather.png'
+import weatherImage from '../assets/img/weather.webp'
 import type { Project } from '../types/project'
 
 export const projects: readonly Project[] = [
@@ -113,7 +113,7 @@ export const projects: readonly Project[] = [
     githubUrl: 'https://github.com/IhorKozloff/weather-java-project',
     image: {
       src: weatherImage,
-      alt: 'W-Clear weather application interface',
+      alt: 'W-Clear winter homepage with current weather for Kharkiv against a snowy landscape',
     },
     technologies: ['JavaScript', 'HTML5', 'CSS3', 'SASS'],
   },
