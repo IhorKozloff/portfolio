@@ -4,6 +4,7 @@ import { headerLinks, navigationItems } from '../../data/navigation'
 import { profile } from '../../data/profile'
 import { Button } from '../ui/Button'
 import { Container } from '../ui/Container'
+import './Hero.css'
 
 const competencyAccents = {
   frontend: 'text-[#60A5FA]',
@@ -41,17 +42,13 @@ export function Hero() {
         className="pt-7 sm:pt-10 lg:pt-4"
       >
         <div className="relative isolate grid items-center gap-7 pt-[clamp(9.25rem,44vw,11.75rem)] md:pt-0 lg:grid-cols-[minmax(0,1fr)_38%] lg:gap-8">
-          <img
-            src={portrait}
-            alt="Ihor Kozlov"
-            width={1312}
-            height={1199}
-            className="pointer-events-none absolute -top-4 left-1/2 z-0 h-auto w-[clamp(11.25rem,55vw,15rem)] -translate-x-1/2 object-contain [mask-composite:intersect]
-              [mask-image:linear-gradient(to_right,transparent,black_28%,black_67%,transparent_88%),linear-gradient(to_bottom,transparent,black_10%,black_65%,transparent_96%)]
+          <div
+            className="hero-portrait pointer-events-none absolute -top-4 left-1/2 z-0 w-[clamp(11.25rem,55vw,15rem)] -translate-x-1/2
               md:-top-3 md:right-0 md:left-auto md:w-[clamp(15rem,32vw,20rem)] md:translate-x-0
-              lg:top-[calc(-1*clamp(2.5rem,3.75vw,3.25rem))] lg:right-auto lg:left-[clamp(46%,calc(46%_+_(80rem_-_100vw)*0.23),52%)] lg:w-[clamp(32.5rem,49vw,40.625rem)] lg:-translate-x-1/2
-              lg:[mask-image:linear-gradient(to_right,transparent_6%,rgb(0_0_0_/_0.74)_29%,black_39%,black_62%,rgb(0_0_0_/_0.74)_71%,transparent_94%),linear-gradient(to_bottom,transparent,black_11%,black_52%,rgb(0_0_0_/_0.53)_76%,transparent_98%)]"
-          />
+              lg:top-[calc(-1*clamp(2.5rem,3.75vw,3.25rem))] lg:right-auto lg:left-[clamp(46%,calc(46%_+_(80rem_-_100vw)*0.23),52%)] lg:w-[clamp(32.5rem,49vw,40.625rem)] lg:-translate-x-1/2"
+          >
+            <img src={portrait} alt="Ihor Kozlov" width={1312} height={1199} className="block h-auto w-full object-contain" />
+          </div>
           <div className="relative z-10 min-w-0 md:max-lg:max-w-[calc(100%-15rem)] lg:max-w-md xl:max-w-lg">
             <p className="flex items-center gap-2 text-xs font-semibold tracking-widest text-accent-light">
               <span aria-hidden="true" className="size-2 shrink-0 rounded-full bg-primary bg-aurora" />
